@@ -3,6 +3,7 @@
 ASTR 660 — Computational Astrophysics Final Project
 
 **Author:** Allen Neil C. Garcia
+
 **Student No.:** 115025892
 
 This repository contains the Python scripts and reference data required to reproduce the computational and scientific analyses presented in the final project report.
