@@ -6,7 +6,7 @@ from time import perf_counter
 import numpy as np
 import matplotlib.pyplot as plt
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 # Code time unit recorded in the HSE notebook.
 UNIT_T_S = 3.15569252e17
 GYR_S = 365.25*86400*1e9

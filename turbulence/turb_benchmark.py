@@ -15,7 +15,7 @@ from scipy.signal import convolve, fftconvolve
 
 from turb_filter import spherical_kernel
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 GRID_SIZES = [16,32,48,64]
 FILTER_RADII = [4,8]
 N_REPEATS = 3

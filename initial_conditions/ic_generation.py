@@ -12,7 +12,7 @@ from time import perf_counter
 import numpy as np
 import matplotlib.pyplot as plt
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 
 # Adopt the production settings used in the original Perseus IC construction.
 M200 = 6.65e14       # Msun

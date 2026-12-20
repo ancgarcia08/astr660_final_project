@@ -21,7 +21,7 @@ KPC = 3.08567758149e21
 GYR = 3.15569252e16
 FIELDS = ("original_speed", "bulk_speed", "turbulent_speed")
 SNAPSHOTS = [170, 260, 480]
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 
 
 TITLES = ["Total speed", "Bulk speed", "Turbulent residual speed"]

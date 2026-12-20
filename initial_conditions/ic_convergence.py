@@ -17,7 +17,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 from scipy.integrate import quad
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 M200 = 6.65e14      # Msun
 R200 = 1790.0       # kpc
 C_NFW = 5

@@ -10,9 +10,10 @@ import time
 import numpy as np
 from scipy.signal import fftconvolve
 
-INPUT_DIR = Path("mock_velocity_fields")
-OUTPUT_DIR = Path("mock_filtered_fields")
-SNAPSHOT_NUMBERS = [1, 2, 3]
+ROOT = Path(__file__).resolve().parents[1]
+INPUT_DIR = (ROOT / "data" / "processed" / "turbulence" / "reduced_L5_core200kpc_Rmax50kpc")
+OUTPUT_DIR = (ROOT / "data" / "processed" / "turbulence" / "filtered_L5_core200kpc_Rmax50kpc")
+SNAPSHOT_NUMBERS = [480]
 INITIAL_RADIUS = 4  # cells
 RADIUS_INCREMENT = 1  # cells
 TOLERANCE = 0.1

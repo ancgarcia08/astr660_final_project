@@ -8,14 +8,23 @@ import time
 
 import numpy as np
 
+# Repository root
+ROOT = Path(__file__).resolve().parents[1]
+
 # User parameters
-SNAPSHOT_DIR = Path('.')
-SNAPSHOT_NUMBERS = [170]
+SNAPSHOT_DIR = ROOT / "data"
+SNAPSHOT_NUMBERS = [480]
+
 CENTER_KPC = (2000.0, 2000.0, 2000.0)
 CORE_DIAMETER_KPC = 200.0
 LEVEL = 5
 MAX_RADIUS_KPC = 50.0
-OUTPUT_DIR = Path(f'reduced_L{LEVEL}_core{CORE_DIAMETER_KPC:g}kpc_Rmax{MAX_RADIUS_KPC:g}kpc')
+
+OUTPUT_DIR = (
+    ROOT / "data" / "processed" / "turbulence"
+    / f"reduced_L{LEVEL}_core{CORE_DIAMETER_KPC:g}kpc_Rmax{MAX_RADIUS_KPC:g}kpc"
+)
+
 OVERWRITE = False
 
 

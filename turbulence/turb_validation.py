@@ -13,7 +13,7 @@ import numpy as np
 
 import turb_filter as filt
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 N_CORE = 64
 PADDING = 16
 CELL_SIZE_KPC = 1.0

@@ -11,7 +11,7 @@ from time import perf_counter
 import numpy as np
 import matplotlib.pyplot as plt
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 R_MIN, R_MAX, N_BINS = 1.0, 100.0, 50
 G, KPC, MSUN = 6.67430e-8, 3.08567758149e21, 1.9885e33
 # Fixed external potential parameters used in the HSE notebook/run.
