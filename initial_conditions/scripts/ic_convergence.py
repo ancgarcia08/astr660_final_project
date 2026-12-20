@@ -240,8 +240,8 @@ def main():
     npz_path = args.output_dir/"ic_convergence.npz"
     figure_names = ["ic_convergence", "ic_convergence_radial_errors"]
     paths = [csv_path, npz_path] + [
-        args.figure_dir/f"{name}.{ext}"
-        for name in figure_names for ext in ("png", "pdf")
+        args.figure_dir/f"{name}.png"
+        for name in figure_names
     ]
     if not args.overwrite and any(path.exists() for path in paths):
         raise FileExistsError("Output already exists; use --overwrite or another directory.")
@@ -263,12 +263,14 @@ def main():
     print(f"Saved {npz_path}")
 
     set_style()
-    for name, plot in zip(figure_names, (plot_convergence, plot_radial_errors)):
+    for name, plot in zip(
+        figure_names, (plot_convergence, plot_radial_errors)
+    ):
         fig = plot(result)
-        for ext in ("png", "pdf"):
-            path = args.figure_dir/f"{name}.{ext}"
-            fig.savefig(path, dpi=300, bbox_inches="tight")
-            print(f"Saved {path}")
+        path = args.figure_dir/f"{name}.png"
+        fig.savefig(path, dpi=300, bbox_inches="tight")
+        print(f"Saved {path}")
+
         if not args.show:
             plt.close(fig)
     if args.show:
