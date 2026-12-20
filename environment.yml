@@ -1,0 +1,36 @@
+name: astr660-proj
+
+channels:
+  - conda-forge
+  - nodefaults
+
+dependencies:
+  # Python
+  - python=3.12.15
+  - pip
+
+  # Scientific computing
+  - numpy=2.5.5
+  - scipy=1.18.1
+  - pandas=3.0.6
+  - matplotlib=3.10.9
+
+  # Astrophysical data analysis
+  - yt=4.4.2
+  - unyt=3.1.0
+  - h5py=3.16.0
+
+  # Numerical acceleration
+  - numba=0.68.1
+  - llvmlite=0.50.0
+
+  # Build dependencies
+  - cython=3.3.2
+  - setuptools=84.2.1
+  - setuptools-scm=10.3.4
+  - pyyaml=6.0.3
+
+  # Additional cluster_generator dependencies
+  - pip:
+      - kspace==0.1.0
+      - ruamel.yaml==0.19.1
