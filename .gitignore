@@ -36,6 +36,8 @@ Data_[0-9][0-9][0-9][0-9][0-9][0-9]
 /cg_imp/*
 /data/*
 !/data/README.md
+!/data/hse_profiles.npz
+!/data/Record__Conservation
 /figures/
 
 # -------------------------------------------------
