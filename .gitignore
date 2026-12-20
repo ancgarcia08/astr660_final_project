@@ -33,6 +33,7 @@ Data_[0-9][0-9][0-9][0-9][0-9][0-9]
 # -------------------------------------------------
 # Simulation data and generated scientific outputs
 # -------------------------------------------------
+/cg_imp/*
 /data/*
 !/data/README.md
 /figures/
